@@ -1,4 +1,4 @@
-﻿validate_prd — docs\prd
+validate_prd — docs\prd
 
 ok    [files] 12개 파일 존재
 ok    [header/meta] 검사 완료
